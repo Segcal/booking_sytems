@@ -1,0 +1,9 @@
+node_modules
+dist
+tmp
+var
+.env*
+.git
+coverage
+.agents
+.claude
